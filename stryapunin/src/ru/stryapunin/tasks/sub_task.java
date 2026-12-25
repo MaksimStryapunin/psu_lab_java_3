@@ -1,7 +1,8 @@
-package tasks;
+package ru.stryapunin.tasks;
 
-import sup.*;
-import java.util.*;
+import ru.stryapunin.sup.inputvalidator;
+
+import java.util.Scanner;
 
 public interface sub_task {
     Scanner scanner = new Scanner(System.in);

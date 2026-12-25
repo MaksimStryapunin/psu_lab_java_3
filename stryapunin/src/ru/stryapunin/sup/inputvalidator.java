@@ -1,4 +1,4 @@
-package sup;
+package ru.stryapunin.sup;
 
 import java.util.Scanner;
 

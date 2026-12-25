@@ -1,4 +1,4 @@
-package tasks;
+package ru.stryapunin.tasks;
 
 public class task7_3 implements sub_task {
 

@@ -1,8 +1,9 @@
-import java.util.*;
-import java.io.*;
+package ru.stryapunin.main;
 
-import sup.*;
-import tasks.*;
+import java.util.*;
+
+import ru.stryapunin.sup.*;
+import ru.stryapunin.tasks.*;
 
 public class Main {
     //======================================================================================================================
