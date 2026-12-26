@@ -79,7 +79,7 @@ public class task1_5 implements sub_task {
     @Override
     public void add_new() {
         while (true) {
-            System.out.print("'n' — новый. '1' — сколько сейчас заряжено патронов. '2' — заряжен он или разряжен. '3' — перезарядка. '4' — разрядить. 'Enter' — выстрел. 'q' — назад\n:");
+            System.out.print("'n' - новый. '1' - сколько сейчас заряжено патронов. '2' - заряжен он или разряжен. '3' - перезарядка. '4' - разрядить. 'Enter' - выстрел. 'q' - назад\n:");
             String choice = sub_task.scanner.nextLine().trim().toLowerCase();
             switch (choice) {
                 case "n": {
